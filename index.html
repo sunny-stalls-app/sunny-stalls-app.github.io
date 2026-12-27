@@ -1,5 +1,135 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sunny Stalls — combine frutas, construa sua feira</title><meta name="description" content="Match-3 cozy de feira brasileira. Combine frutas, atenda clientes, construa sua feira. Offline, no seu ritmo."><style>body{margin:0;font-family:system-ui,sans-serif;background:#fff7e8;color:#3b2a1a}header{text-align:center;padding:48px 20px 8px}h1{font-size:44px;margin:0;color:#c2410c}p.lead{font-size:19px;max-width:620px;margin:14px auto;line-height:1.5}.shots{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;padding:24px}.shots img{width:230px;border-radius:18px;box-shadow:0 8px 24px #0003}section{max-width:680px;margin:0 auto;padding:8px 20px 32px;line-height:1.6}footer{text-align:center;padding:24px;font-size:14px}a{color:#c2410c}</style></head><body>
-<header><h1>🍓 Sunny Stalls</h1><p class="lead">Combine frutas, atenda os clientes de cada bairro e construa sua feira brasileira — toldo, banca e praça do seu jeito.</p></header>
-<div class="shots"><img src="img/arena.png" alt="Tela inicial do Sunny Stalls"><img src="img/mapa.png" alt="Mapa de bairros"><img src="img/barraca.png" alt="Construir a feira"></div>
-<section><h2>Como é jogar</h2><p>Match-3 cozy em sessões curtas: 440 fases em 30 bairros (e crescendo rumo a 1.000), 16 frutas, mini-game de montar suco, fases HARD pra quem quer desafio e duelo 1x1 opcional. Joga <strong>offline</strong>, no seu ritmo — perder não apaga seu progresso e faltar um dia não pune. Em 21 línguas.</p><p><em>Em desenvolvimento. Ainda não está nas lojas — quando estiver, o link aparece aqui.</em></p></section>
-<footer><a href="privacidade.html">Política de privacidade</a> · <a href="suporte.html">Suporte</a></footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunny Stalls — Match-3 de feira brasileira, 100% offline</title>
+    <meta
+      name="description"
+      content="Combine frutas, atenda clientes e construa sua feira brasileira em 1.000 fases e 67 bairros. 20 frutas, 21 idiomas, 100% offline, sem anúncios invasivos e sem vidas."
+    />
+    <meta name="theme-color" content="#D94E2A" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sunny Stalls — Match-3 de feira brasileira, 100% offline" />
+    <meta
+      property="og:description"
+      content="1.000 fases em 67 bairros, 20 frutas, 21 idiomas, 100% offline, sem anúncios invasivos e sem sistema de vidas."
+    />
+    <meta property="og:image" content="https://sunny-stalls-app.github.io/og-sunny-stalls.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="awning" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <img src="favicon.svg" alt="" width="32" height="32" />
+          <span>Sunny Stalls</span>
+        </a>
+        <div class="header-controls">
+          <nav class="site-nav" aria-label="Navegação principal">
+            <a href="index.html" aria-current="page">Início</a>
+            <a href="privacidade.html">Privacidade</a>
+            <a href="termos.html">Termos</a>
+            <a href="suporte.html">Suporte</a>
+          </nav>
+          <nav class="lang-switch" aria-label="Idioma">
+            <a href="index.html" hreflang="pt-BR" aria-current="page">PT</a>
+            <a href="en/index.html" hreflang="en">EN</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <img
+            class="hero-wordmark"
+            src="wordmark.png"
+            alt="Sunny Stalls"
+            width="260"
+            height="169"
+            decoding="async"
+          />
+          <span class="eyebrow">v0.384.0 · Em desenvolvimento ativo</span>
+          <h1>Combine frutas, <span>construa sua feira</span></h1>
+          <p class="lead">
+            Match-3 acolhedor de feira brasileira: atenda os clientes de cada bairro, prepare sucos e personalize
+            toldo, banca e praça — 100% offline, sem anúncios invasivos e sem sistema de vidas ou espera.
+          </p>
+          <div class="actions">
+            <a class="btn btn--primary" href="suporte.html">Falar com o suporte</a>
+            <a class="btn btn--secondary" href="privacidade.html">Política de privacidade</a>
+          </div>
+          <p class="meta">
+            Ainda não está nas lojas — quando estrear no Google Play e na App Store, os links oficiais aparecerão aqui.
+          </p>
+          <div class="stats">
+            <div class="stat"><strong>1.000</strong><span>fases desenhadas</span></div>
+            <div class="stat"><strong>67</strong><span>bairros pra explorar</span></div>
+            <div class="stat"><strong>20</strong><span>frutas tropicais</span></div>
+            <div class="stat"><strong>21</strong><span>idiomas suportados</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="shots">
+            <figure class="shot">
+              <img src="img/arena.png" alt="Tela inicial do Sunny Stalls" width="360" height="760" />
+              <figcaption>Tela inicial e arena</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="img/mapa.png" alt="Mapa de bairros do Sunny Stalls" loading="lazy" width="360" height="760" />
+              <figcaption>Mapa de 67 bairros</figcaption>
+            </figure>
+            <figure class="shot">
+              <img src="img/barraca.png" alt="Personalização da barraca" loading="lazy" width="360" height="760" />
+              <figcaption>Personalização da feira</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cards">
+            <article class="card">
+              <h3>100% offline</h3>
+              <p>Seu progresso fica salvo apenas no aparelho. Nenhum cadastro obrigatório e zero rastreadores.</p>
+            </article>
+            <article class="card">
+              <h3>Sem sistema de vidas</h3>
+              <p>Perder uma fase não trava você por minutos e faltar um dia nunca pune seu progresso.</p>
+            </article>
+            <article class="card">
+              <h3>Sem anúncios invasivos</h3>
+              <p>Sem banners cobrindo o tabuleiro nem vídeos forçados entre uma partida e outra.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Sunny Stalls — Match-3 de feira brasileira. 100% offline.</span>
+        <div class="footer-links">
+          <a href="privacidade.html">Privacidade</a>
+          <a href="termos.html">Termos</a>
+          <a href="suporte.html">Suporte</a>
+          <a href="mailto:support@sunnystalls.com">support@sunnystalls.com</a>
+          <a href="https://github.com/sunny-stalls-app" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
